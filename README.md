@@ -1,0 +1,2 @@
+# Non-stationary-3D-Structure-Reconstruction-from-Three-section-Sparse-Slices-Based-on-LNN
+This research aims to solve low multi-slice feature fusion efficiency and insufficient 3D topological/detailed characterization by sparse slices. Leveraging logarithmic neural networks’ feature learning advantages, it breaks through key bottlenecks for high-precision reconstruction under sparse slice conditions.
